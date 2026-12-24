@@ -4,9 +4,10 @@ Static recipe site: https://lukelash.github.io/cookbook/
 
 ## Add a recipe
 
-Add `content/recipes/<name>.json` (copy `sample-pancakes.json`).
+Add `content/recipes/<name>.json` (copy `lemon-cheesecake.json`).
 
-- `originalSteps` holds the recipe as written.
+- `originalIngredients` and `originalSteps` hold the recipe as written.
+- `ingredients` holds the amounts used for scaling; `group` adds a heading.
 - `steps` uses `{id}` for an ingredient's full amount, or `{id:0.5}` for half of it.
 
 ## Add a photo

@@ -6,11 +6,12 @@ export type Recipe = {
   slug: string;
   title: string;
   description: string;
-  servings: number;
+  servings?: number;
   source?: string;
   tags: string[];
   ingredients: Ingredient[];
-  originalSteps: string[]; // exactly as given
+  originalIngredients: { heading?: string; lines: string[] }[]; // exactly as given
+  originalSteps: string[];
   steps: string[]; // same steps with {ingredient} tokens
   photo: string | null;
 };

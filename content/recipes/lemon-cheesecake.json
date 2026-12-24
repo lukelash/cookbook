@@ -1,0 +1,39 @@
+{
+  "title": "Lemon Cheesecake",
+  "description": "Vanilla wafer crust, lemon cream cheese filling and a sour cream topping.",
+  "tags": ["dessert", "cheesecake", "lemon"],
+  "ingredients": [
+    { "group": "Crust", "id": "wafers", "qty": 2, "unit": "cup", "units": "cups", "name": "Nilla wafer crumbs" },
+    { "group": "Crust", "id": "butter", "qty": 0.3333333, "unit": "cup", "units": "cups", "name": "melted butter" },
+    { "group": "Filling", "id": "cream-cheese", "qty": 3, "unit": "(8 oz) package", "units": "(8 oz) packages", "name": "cream cheese" },
+    { "group": "Filling", "id": "filling-sugar", "qty": 1, "unit": "cup", "units": "cups", "name": "sugar" },
+    { "group": "Filling", "id": "eggs", "qty": 3, "name": "egg", "names": "eggs" },
+    { "group": "Filling", "id": "zest", "qty": 2, "unit": "tbsp", "name": "grated lemon zest" },
+    { "group": "Filling", "id": "juice", "qty": 3, "unit": "tbsp", "name": "fresh lemon juice" },
+    { "group": "Topping", "id": "sour-cream", "qty": 16, "unit": "oz", "name": "sour cream" },
+    { "group": "Topping", "id": "topping-sugar", "qty": 0.25, "unit": "cup", "units": "cups", "name": "sugar" },
+    { "group": "Topping", "id": "vanilla", "qty": 1, "unit": "tsp", "name": "vanilla" }
+  ],
+  "originalIngredients": [
+    { "heading": "Crust", "lines": ["2 c. Nilla wafer crumbs", "1/3 c. melted butter"] },
+    { "heading": "Filling", "lines": ["(3) 8 oz cream cheese", "1 c. sugar", "3 eggs", "2 T grated lemon zest", "3 T fresh lemon juice"] },
+    { "heading": "Topping", "lines": ["16 oz sour cream", "1/4 c. sugar", "1 tsp vanilla"] }
+  ],
+  "originalSteps": [
+    "Pat crust into 8 or 9 in springform pan. Bake at 350° for 8 min before adding filling.",
+    "Filling: beat softened cream cheese w/ sugar until fluffy. Add eggs one at a time beating until smooth. Add lemon juice & zest and mix. Add to crust & bake @ 350° for 45 min.",
+    "Meanwhile combine topping ingredients & mix until smooth.",
+    "When filling is baked let stand on rack for 15 min. Turn oven up to 450°. Add sour cream topping & bake another 7 min. Cool & refridgerate, garnish w/ lemon slices."
+  ],
+  "steps": [
+    "Combine {wafers} and {butter}. Pat into an 8 or 9 inch springform pan and bake at 350°F for 8 minutes.",
+    "Beat {cream-cheese}, softened, with {filling-sugar} until fluffy.",
+    "Add {eggs}, one at a time, beating until smooth.",
+    "Add {juice} and {zest} and mix.",
+    "Pour the filling onto the crust and bake at 350°F for 45 minutes.",
+    "Meanwhile, mix {sour-cream}, {topping-sugar} and {vanilla} until smooth.",
+    "Let the baked cheesecake stand on a rack for 15 minutes. Turn the oven up to 450°F.",
+    "Spread the sour cream topping over the cheesecake and bake for another 7 minutes.",
+    "Cool and refrigerate. Garnish with lemon slices."
+  ]
+}

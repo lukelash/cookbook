@@ -4,6 +4,7 @@ export type Ingredient = {
   unit?: string;
   units?: string; // plural unit, e.g. "cups"
   name: string;
+  group?: string; // heading, e.g. "Crust"
   names?: string; // plural name, e.g. "eggs"
 };
 
