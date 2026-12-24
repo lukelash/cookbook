@@ -23,3 +23,8 @@ test("every recipe only references ingredients it lists", () => {
     for (const step of recipe.steps) fillStep(step, recipe.ingredients, 1);
   }
 });
+
+test("shows small cup amounts in tablespoons", () => {
+  const butter = [{ id: "butter", qty: 1 / 3, unit: "cup", name: "butter" }];
+  assert.equal(fillStep("{butter}", butter, 0.5), "2⅔ tbsp butter");
+});

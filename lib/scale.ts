@@ -28,6 +28,8 @@ export function formatQty(n: number): string {
 export function formatIngredient(i: Ingredient, factor: number): string {
   if (i.qty === undefined) return i.name;
   const n = i.qty * factor;
+  // there is no measuring cup under ¼, so switch to tablespoons
+  if (i.unit === "cup" && n < 0.24) return `${formatQty(n * 16)} tbsp ${i.name}`;
   const plural = n > 1;
   const unit = plural ? (i.units ?? i.unit) : i.unit;
   const name = plural ? (i.names ?? i.name) : i.name;
