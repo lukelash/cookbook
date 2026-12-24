@@ -8,6 +8,8 @@ export type Recipe = {
   description: string;
   servings?: number;
   source?: string;
+  sourceUrl?: string; // for web recipes: link instead of copying their text
+  scaleNote?: string;
   tags: string[];
   ingredients: Ingredient[];
   originalIngredients: { heading?: string; lines: string[] }[]; // exactly as given

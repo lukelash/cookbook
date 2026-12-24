@@ -8,6 +8,7 @@ Add `content/recipes/<name>.json` (copy `lemon-cheesecake.json`).
 
 - `originalIngredients` and `originalSteps` hold the recipe as written.
 - `ingredients` holds the amounts used for scaling; `group` adds a heading.
+- For a recipe from a website, set `sourceUrl`, leave the two `original` lists empty and write `steps` in your own words.
 - `steps` uses `{id}` for an ingredient's full amount, or `{id:0.5}` for half of it.
 
 ## Add a photo

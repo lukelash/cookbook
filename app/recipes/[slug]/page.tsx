@@ -17,7 +17,11 @@ export default async function RecipePage({ params }: { params: Promise<{ slug: s
       <h1>{recipe.title}</h1>
       <Photo src={recipe.photo} alt={recipe.title} />
       <p>{recipe.description}</p>
-      {recipe.source && <p className="muted">Source: {recipe.source}</p>}
+      {recipe.source && (
+        <p className="muted">
+          Source: {recipe.sourceUrl ? <a href={recipe.sourceUrl}>{recipe.source}</a> : recipe.source}
+        </p>
+      )}
       <RecipeView recipe={recipe} />
     </article>
   );

@@ -40,6 +40,13 @@ export default function RecipeView({ recipe }: { recipe: Recipe }) {
         <p className="muted">Serves {+(recipe.servings * (detailed ? factor : 1)).toFixed(1)}</p>
       )}
       {detailed && factor !== 1 && <p className="muted">Cooking times and pan sizes are not scaled.</p>}
+      {detailed && factor > 1 && recipe.scaleNote && <p className="muted">{recipe.scaleNote}</p>}
+      {!detailed && recipe.sourceUrl ? (
+        <p>
+          <a href={recipe.sourceUrl}>Read the original recipe at {recipe.source}</a>
+        </p>
+      ) : (
+        <>
       <h2>Ingredients</h2>
       {ingredientGroups.map((g) => (
         <Fragment key={g.heading ?? ""}>
@@ -57,6 +64,8 @@ export default function RecipeView({ recipe }: { recipe: Recipe }) {
           <li key={n}>{s}</li>
         ))}
       </ol>
+        </>
+      )}
     </>
   );
 }

@@ -1,0 +1,31 @@
+{
+  "title": "Instant Pot Black Beans",
+  "description": "No-soak black beans with onion, garlic and cumin. Serves 4 to 6.",
+  "source": "Amy + Jacky, Pressure Cook Recipes",
+  "sourceUrl": "https://www.pressurecookrecipes.com/instant-pot-black-beans/",
+  "scaleNote": "Check your pot's capacity: beans should not fill a pressure cooker more than halfway.",
+  "tags": ["beans", "instant pot", "side"],
+  "ingredients": [
+    { "id": "beans", "qty": 1, "unit": "lb", "name": "dried black beans, rinsed (not soaked)" },
+    { "id": "onion", "qty": 1, "name": "onion, chopped", "names": "onions, chopped" },
+    { "id": "garlic", "qty": 8, "name": "garlic clove, chopped", "names": "garlic cloves, chopped" },
+    { "id": "stock", "qty": 6, "unit": "cup", "units": "cups", "name": "unsalted chicken stock" },
+    { "id": "cumin", "qty": 1, "unit": "tsp", "name": "ground cumin" },
+    { "id": "oregano", "qty": 1, "unit": "tsp", "name": "oregano" },
+    { "id": "bay", "qty": 3, "name": "bay leaf", "names": "bay leaves" },
+    { "id": "oil", "qty": 1, "unit": "tbsp", "name": "olive oil" },
+    { "id": "salt", "qty": 0.5, "unit": "tsp", "name": "coarse kosher salt, plus more to taste" },
+    { "id": "cilantro", "name": "chopped cilantro, to garnish" }
+  ],
+  "originalIngredients": [],
+  "originalSteps": [],
+  "steps": [
+    "Rinse {beans}, pick out any stones and drain.",
+    "Heat the Instant Pot on Sauté (More) until it reads HOT. Add {oil} and {onion} and cook for 3 minutes.",
+    "Add {cumin}, {oregano} and {bay} and cook for 1 minute. Add {garlic} and cook for 30 seconds.",
+    "Pour in {stock:0.1666667} and scrape up the browned bits from the bottom.",
+    "Add the beans, {salt} and the remaining {stock:0.8333333}, then stir.",
+    "Seal and cook on High Pressure for 50 minutes. Let the pressure release naturally for 20 minutes, then vent the rest.",
+    "Season with more salt to taste and garnish with cilantro. For thicker beans, simmer on Sauté."
+  ]
+}
