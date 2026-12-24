@@ -1,9 +1,9 @@
 {
   "title": "Lemon Cheesecake",
-  "description": "Vanilla wafer crust, lemon cream cheese filling and a sour cream topping.",
+  "description": "Biscoff cookie crust, lemon cream cheese filling and a sour cream topping.",
   "tags": ["dessert", "cheesecake", "lemon"],
   "ingredients": [
-    { "group": "Crust", "id": "wafers", "qty": 2, "unit": "cup", "units": "cups", "name": "Nilla wafer crumbs" },
+    { "group": "Crust", "id": "wafers", "qty": 2, "unit": "cup", "units": "cups", "name": "Biscoff cookie crumbs" },
     { "group": "Crust", "id": "butter", "qty": 0.3333333, "unit": "cup", "units": "cups", "name": "melted butter" },
     { "group": "Filling", "id": "cream-cheese", "qty": 3, "unit": "(8 oz) package", "units": "(8 oz) packages", "name": "cream cheese" },
     { "group": "Filling", "id": "filling-sugar", "qty": 1, "unit": "cup", "units": "cups", "name": "sugar" },
