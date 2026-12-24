@@ -1,0 +1,40 @@
+{
+  "title": "Instant Pot Beef Burgundy",
+  "description": "Beef braised in red wine with mushrooms and onion.",
+  "servings": 6,
+  "source": "Joanna Cismaru, Jo Cooks",
+  "sourceUrl": "https://www.jocooks.com/recipes/instant-pot-beef-burgundy/",
+  "scaleNote": "Check your pot's capacity before making a bigger batch. You may need to brown the beef in more rounds.",
+  "tags": ["beef", "instant pot", "dinner"],
+  "ingredients": [
+    { "id": "oil", "qty": 2, "unit": "tbsp", "name": "olive oil" },
+    { "id": "beef", "qty": 2, "unit": "lb", "name": "cubed stewing beef (such as chuck)" },
+    { "id": "salt", "qty": 1, "unit": "tsp", "name": "salt, or to taste" },
+    { "id": "pepper", "qty": 1, "unit": "tsp", "name": "pepper, or to taste" },
+    { "id": "butter", "qty": 2, "unit": "tbsp", "name": "unsalted butter" },
+    { "id": "mushrooms", "qty": 8, "unit": "oz", "name": "cremini mushrooms, halved" },
+    { "id": "onion", "qty": 1, "name": "medium white onion, diced", "names": "medium white onions, diced" },
+    { "id": "garlic", "qty": 4, "name": "garlic clove, minced", "names": "garlic cloves, minced" },
+    { "id": "paste", "qty": 2, "unit": "tbsp", "name": "tomato paste" },
+    { "id": "wine", "qty": 750, "unit": "ml", "name": "dry red wine (such as Burgundy or Pinot Noir)" },
+    { "id": "broth", "qty": 1, "unit": "cup", "units": "cups", "name": "low-sodium beef broth" },
+    { "id": "bay", "qty": 2, "name": "bay leaf", "names": "bay leaves" },
+    { "id": "thyme", "qty": 2, "name": "sprig fresh thyme", "names": "sprigs fresh thyme" },
+    { "id": "cornstarch", "qty": 1, "unit": "tbsp", "name": "cornstarch" },
+    { "id": "water", "qty": 1, "unit": "tbsp", "name": "water" },
+    { "id": "parsley", "qty": 1, "unit": "tbsp", "name": "chopped fresh parsley" }
+  ],
+  "originalIngredients": [],
+  "originalSteps": [],
+  "steps": [
+    "Season {beef} with {salt} and {pepper}.",
+    "Heat {oil} in the Instant Pot on Sauté. Brown the beef on all sides, then set it aside.",
+    "Melt {butter} in the pot. Cook {mushrooms} and {onion} for 4 to 5 minutes, until the onion softens and the mushrooms start to brown.",
+    "Add {garlic} and cook for 30 seconds. Stir in {paste} and cook for 1 to 2 minutes.",
+    "Stir in {wine}, {broth}, {bay} and {thyme}. Return the beef to the pot.",
+    "Seal and cook on High Pressure for 25 minutes. Let the pressure release naturally for 10 minutes, then quick release the rest.",
+    "Turn on Sauté and simmer for 10 to 15 minutes to reduce a little.",
+    "Whisk {cornstarch} with {water}, stir into the pot and let the sauce thicken.",
+    "Adjust the seasoning, sprinkle with {parsley} and serve over mashed potatoes or noodles."
+  ]
+}
